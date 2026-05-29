@@ -223,3 +223,9 @@ func WithSerializables(msgs ...any) Option {
 		}
 	})
 }
+
+func WithMaxIdleConns(n int) Option {
+	return OptionFunc(func(cfg *Config) {
+		cfg.maxIdleConns = n
+	})
+}
